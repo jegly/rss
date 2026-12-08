@@ -30,7 +30,7 @@ buildscript {
     }
     dependencies {
         classpath("com.google.devtools.ksp:symbol-processing-gradle-plugin:2.3.14")
-        classpath("com.google.dagger:hilt-android-gradle-plugin:2.60.1")
+        classpath("com.google.dagger:hilt-android-gradle-plugin:2.61")
     }
 }
 
