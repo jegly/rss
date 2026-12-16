@@ -83,7 +83,7 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp-dnsoverhttps:5.5.1")
 
     // Hilt
-    implementation("com.google.dagger:hilt-android:2.60.1")
+    implementation("com.google.dagger:hilt-android:2.61")
     "ksp"("com.google.dagger:hilt-compiler:2.61")
     implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
     implementation("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0")
